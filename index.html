@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#070b22">
+  <meta name="description" content="A bright, bite-sized Pac-Man maze game for your phone.">
+  <title>Pac-Man — Midnight Maze</title>
+  <link rel="stylesheet" href="game/style.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="Pac-Man game">
+    <header class="hud" aria-label="Game status">
+      <div class="stat"><span class="label">SCORE</span><strong id="score">00000</strong></div>
+      <div class="stat"><span class="label">HIGH</span><strong id="high">00000</strong></div>
+      <div class="stat"><span class="label">LEVEL</span><strong id="level">01</strong></div>
+      <div class="stat lives-stat"><span class="label">LIVES</span><strong id="lives" aria-label="3 lives">● ● ●</strong></div>
+    </header>
+
+    <section class="board-wrap" aria-label="Maze">
+      <canvas id="game" aria-label="Pac-Man maze. Swipe or use the direction pad to move." role="img"></canvas>
+      <div class="toast" id="toast" aria-live="polite"></div>
+    </section>
+
+    <footer class="controls">
+      <div class="dpad" role="group" aria-label="Direction controls">
+        <button class="dir up" data-dir="up" aria-label="Move up">▲</button>
+        <button class="dir left" data-dir="left" aria-label="Move left">◀</button>
+        <button class="dir down" data-dir="down" aria-label="Move down">▼</button>
+        <button class="dir right" data-dir="right" aria-label="Move right">▶</button>
+      </div>
+      <div class="utility">
+        <button id="pause" class="utility-btn" aria-label="Pause game">Ⅱ <span>PAUSE</span></button>
+        <button id="mute" class="utility-btn" aria-label="Mute audio">♫ <span>SOUND</span></button>
+      </div>
+    </footer>
+    <p class="help">SWIPE TO STEER <span>·</span> ARROWS / WASD <span>·</span> SPACE TO PAUSE</p>
+  </main>
+  <script src="game/main.js" defer></script>
+</body>
+</html>
